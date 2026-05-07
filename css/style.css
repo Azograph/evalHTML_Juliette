@@ -1,0 +1,132 @@
+body {
+    background-color: #f0f0f0;
+    margin: auto;
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+}
+
+p, ul, ol, label, textarea {
+    color:  #333333;
+    font-family: "Open Sans", sans-serif;
+}
+
+a:hover {
+    color:#3b82f6
+}
+
+button, input, textarea {
+    background-color: #e0e0e0;
+}
+
+button:hover {
+    background-color:#3b82f6
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+}
+
+h1 {
+    font-family: "Montserrat", sans-serif;
+}
+
+h2 {
+    border-bottom:1px solid #333333;
+}
+
+h2, h3, h4 {
+    font-family: "Nunito Sans", sans-serif;
+    margin: 0px;
+}
+
+input, textarea {
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+form {
+    ul {
+        list-style: none;
+        padding-left: 20px;
+    }
+    li {
+        margin-bottom: 5px;
+    }
+    input, textarea {
+        margin-bottom: 10px;
+        margin-right: 20px;
+    }
+    fieldset {
+        border-radius: 10px;
+    }
+    button {
+        background-color: #facc15;
+    }
+}
+
+footer {
+    padding: 20px;
+    background-color: #e0e0e0;
+}
+
+
+/* CARD */
+.card {
+    padding: 10px;
+    margin: 10px;
+}
+
+.cardIn {
+    margin-top: 0px;
+    padding-top: 0px;
+}
+
+.cardCode {
+    background-color: #333333;
+    border-radius: 10px;
+    padding: 10px;
+    p {color: #e0e0e0;
+    margin: 0;
+    }
+}
+
+/* CONTAINER FLEX */
+.containerFlex {
+    display: flex;
+    margin: auto;
+}
+
+.containerColumnF {
+    flex-direction: column;
+}
+
+.cardExemple {
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.containerCenter {
+    justify-content: center;
+}
+
+.containerFooter {
+    max-width: 800px;
+    margin: auto;
+}
+
+/* CONTAINER GRID */
+.containerGrid {
+    display: grid;
+}
+

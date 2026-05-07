@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <title>Le guide HTML/CSS pour Débutants</title>
+</head>
+<body>
+    <header>
+        <h1>Le guide HTML/CSS pour Débutants</h1>
+    </header>
+    <main>
+        <section> <!-- INTRODUCTION -->
+            <div class="containerGrid"> 
+                <div class="card">
+                    <h2>Vous rêvez d'apprendre à créer des sites web ?</h2>
+                    <p> Apprenez HTML et CSS ! Vous allez vous initier à la programmation avec des langages accessibles, faciles à apprendre, et incontournables du Web : HTML5 et CSS3.
+                    C’est très souvent par ces langages qu’on commence quand on apprend à programmer, car ils sont à la base de tous les sites que vous pouvez voir lorsque vous naviguez sur internet !</p>
+                </div>
+            </div>
+        </section>
+        <section> <!-- POURQUOI APPRENDRE HTML CSS  -->
+            <div class="containerFlex containerColumnF">
+                <div class="card">
+                    <h2> 5 raisons d'apprendre HTML et CSS</h2>
+                </div>
+                <div class="card"> 
+                    <h3> 1. Ils sont faciles à apprendre </h3>
+                    <p> HTML et CSS sont basés sur des règles et faciles à appréhender pour les débutants. Une fois la syntaxe et la structure comprises, vous pouvez rapidement créer et mettre en forme des pages web. Ils constituent le point de départ idéal pour toute personne intéressée par la programmation ou la création de contenu numérique.</p>
+                </div>
+                <div class="card cardIn">
+                    <h3> 2. Ils sont les fondements du Web </h3>
+                    <p> L'apprentissage du HTML et du CSS constitue une base solide pour comprendre d'autres technologies. Que vous vous orientiez vers le développement front-end avec JavaScript ou que vous exploriez des outils back-end comme Python ou PHP, le HTML et le CSS en sont la clé.</p>
+                </div>
+                <div class="card cardIn">
+                    <h3> 3. Ils permettent à votre portfolio et à votre CV de se démarquer. </h3>
+                    <p> Grâce à vos compétences en HTML et CSS, vous pouvez créer un site web personnalisé pour présenter votre travail, bien plus original que l'utilisation de modèles génériques. Cela démontre votre esprit d'initiative et vos compétences techniques auprès des employeurs potentiels</p>
+                </div>
+                <div class="card cardIn">
+                    <h3> 4. Leur utilité dépasse le cadre du développement web. </h3>
+                    <p> La maîtrise du HTML et du CSS permet aux professionnels du marketing, de la communication et du design de :</p>
+                    <ul>
+                        <li>Mettre à jour et optimiser le contenu web </li>
+                        <li>Améliorer l'expérience utilisateur</li>
+                        <li>Réduire la dépendance aux développeurs externes</li>
+                        <li> Accélérez les flux de publication </li>
+                        <li> Par exemple, un rédacteur publicitaire qui maîtrise le HTML peut publier directement du contenu, ce qui permet de gagner du temps et des ressources.</li>
+                    </ul>
+                </div>
+                <div class="card cardIn">
+                    <h3> 5. Elles ouvrent des portes vers de nouvelles carrières </h3>
+                    <p> Le secteur technologique poursuit sa croissance et notre dépendance au web n'a fait que s'accroître. Du télétravail au commerce électronique, en passant par les réseaux sociaux et les services numériques, HTML et CSS sont au cœur des plateformes que nous utilisons quotidiennement. Les employeurs de tous les secteurs recherchent des candidats maîtrisant les technologies web, et ces compétences sont souvent indispensables pour accéder à des postes plus qualifiés.</p>
+                </div>
+                
+            </div>
+        </section>
+        <section> <!-- LES BALISES DE BASES -->
+            <div class="containerFlex containerColumnF">
+                <div class="card">
+                    <h2> Les balises de bases</h2>
+                </div>
+                <div class="card">
+                    <h3>Les balises de titres</h3>
+                    <p> Il existe plusieurs balises pour les titres, pour le titre le plus important de votre page : la balise h1 aux titres ayant de moins en moins d'importance (h2, h3, h4...) </p>
+                    <div class="card cardExemple">
+                        <h4> Exemple titre h3 :</h4>
+                        <h3> Voici un titre h3</h3>
+                        <div class="card cardCode"> 
+                            <p> &lt;h3> Voici comment écrire un titre en HTML &lt;/h3> </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card cardIn">
+                    <h3>Les balises de textes</h3>
+                    <p> Les balises de texte permettent d'écrire des paragraphes avec la balise p mais aussi des listes par exemple. La balise ul vous permet d'écrire une liste avec des puces (que vous pourrez enlevez par la suite avec le CSS si vous le désirez) alors que la balise ol permet de numéroté. Ces deux dernières balises utilise la balise li pour formé votre liste. </p>
+                    <div class="card cardExemple">
+                        <h4> Exemple de texte avec p :</h4>
+                        <p> Voici un texte écrit avec la balise p, qui vous permet d'écrire des paragraphes. </p>
+                        <div class="card cardCode"> 
+                            <p> &lt;p> Voici comment écrire un paragraphe en HTML &lt;/p> </p>
+                        </div>
+                    </div>
+                    <div class="card cardExemple">
+                        <h4> Exemple de liste avec ol :</h4>
+                        <p>  <ol> <li> Voici une liste ol </li></ol></p>
+                        <div class="card cardCode"> 
+                            <p> &lt;ol> &lt;li> Voici comment écrire une liste numéroté en HTML &lt;/li> &lt;/ol> </p>
+                        </div>
+                    </div>
+                    <div class="card cardExemple">
+                        <h4> Exemple de liste avec ul  :</h4>
+                        <p> <ul> <li> Voici une liste ul </li></ul> </p>
+                        <div class="card cardCode"> 
+                            <p> &lt;ul> &lt;li> Voici comment écrire une liste à puceL &lt;/li> &lt;/ul> </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card cardIn">
+                    <h3>Les liens</h3>
+                    <p> Pour mettre un lien sur votre site, vous aurez besoin de la balise a </p>
+                    <div class="card cardExemple">
+                        <h4> Exemple d'un lien :</h4>
+                        <p><a href="#"> Voici un lien </a></p>
+                        <div class="card cardCode"> 
+                            <p> &lt;a href="#"> Voici comment écrire un lien en HTML. Remplacer le # par le lien &lt;/a> </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card cardIn">
+                    <h3> Les images </h3>
+                    <p> Pour mettre une image sur votre site, vous aurez besoin de la balise img, qui est une balise unique. </p>
+                    <div class="card cardExemple">
+                        <h4> Exemple d'image :</h4>
+                        <img src="images/imageExemple.png" alt="image d'exemple">
+                        <div class="card cardCode"> 
+                            <p> &lt;img src="" alt=""> Voici comment mettre une image en HTML. Mettez le source : src="ici".</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section> <!-- TIPS ET BONNES PRATIQUES -->
+            <div class="containerFlex containerColumnF">
+                <div class="card">
+                    <h2> Tips & bonnes pratiques </h2>
+                </div>
+                <div class="card">
+                    <h3> Organisez vos fichier</h3>
+                    <p> Un projet mal organisé peut vite devenir un cauchemar, surtout si vous travaillez en équipe ou revenez dessus après plusieurs mois. </p>
+                    <h3> Utilisez des conventions de nommage </h3>
+                    <p>Adoptez une méthode de nommage cohérente pour vos fichiers, classes et IDs. Cela rendra votre code plus lisible et professionnel.</p>
+                    <h3> Indentez votre code.</h3>
+                    <p>Organisez votre code avec une indentation claire pour distinguer les niveaux hiérarchiques.</p>
+                </div>
+            </div>
+        </section>
+        <section> <!-- CONTACT -->
+            <div class="containerFlex containerCenter">
+                <div class="card">
+                    <h2> Contact </h2>
+                </div>
+            </div>
+            <div class="containerFlex containerCenter">
+                <div class="card">
+                    <form action="#" method="post">
+                        <fieldset>
+                            <legend><h4>Vous avez une question ?</h4></legend>
+                            <ul>
+                                <li><label> Prénom: </label></li>
+                                <li><input placeholder="Ex:Jacques"type="text" maxlength="20" minlength="2"/></li>
+                                <li><label> Email: </label></li>
+                                <li><input placeholder="Ex:monMail@FAI.com"type="E-mail"/></li>
+                                <li><label> Message: </label> </li>
+                                <li><textarea placeholder="Ecrivez votre message" cols="40" rows="10"></textarea></li>
+                                <li><input type="checkbox"/> <label> Inscription Newsletter </label></li>
+                                <li><button type="submit" value="envoie"> Envoyer </button>
+                                <button type="submit" value="efface"> Effacer </button></li>
+                            </ul>
+                        </fieldset>
+                    </form>
+                    </div>
+                </div>
+        </section>
+    </main>
+    <footer>
+        <div class="containerFlex containerFooter">
+            <div class="card">
+                <nav>
+                    <h4> Sources :</h4>
+                    <ul>
+                        <li> <a href="https://openclassrooms.com/fr/courses/1603881-creez-votre-site-web-avec-html5-et-css3"> OpenClassRooms.com </a></li>
+                        <li> <a href="https://www.citylit.ac.uk/blog/why-learn-html-css#:~:text=Learning%20HTML%20and%20CSS%20provides,and%20CSS%20are%20the%20gateway."> Citylit.ac.uk</a></li>
+                        <li><a href="https://www.w3.org/International/questions/qa-escapes.fr.html"> w3.org</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
