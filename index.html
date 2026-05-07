@@ -3,14 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content=" Guide du HTML CSS">
 
     <link rel="stylesheet" href="./css/style.css"/>
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
 
     <title>Le guide HTML/CSS pour Débutants</title>
+
 </head>
 <body>
 
@@ -19,9 +20,9 @@
             <div><svg aria-label="logo" xmlns="http://www.w3.org/2000/svg" width="123" height="40" viewBox="0 0 123 40" fill="none" id="Logo"><g id="logotype"> <path d="M115.737 11.8284L107.152 0H123L115.737 11.8284Z" fill="#1A1A1A"></path><path d="M96.7638 0.00153177H102.446L113.673 15.4694L98.6121 39.9985L82.9109 39.9992L78.2611 33.5911L74.3266 40L53.926 39.9992L49.2762 33.5911L45.3425 39.9985L11.6236 39.9992L0 23.9822L14.7243 0.00153177H27.5979L13.1866 23.4722L17.2121 29.0195L39.2109 29.0187L47.216 15.9795L43.5891 10.9813H38.8735L31.2042 23.4706L32.9546 25.8824H19.3985L18.0184 23.9807L32.7411 0.00153177H49.1767L53.4287 5.8598L57.025 0.00306355L84.6146 0.000765887L77.8725 10.9813L63.1574 10.9821L60.4026 15.4686L60.4034 15.4694L55.4889 23.4722L59.5144 29.0195H68.195L70.6033 25.0981H60.9848L60.0859 23.6345L65.9291 14.1184H90.2168L84.4738 23.4714L88.4993 29.0187H92.4805L100.486 15.9795L96.8586 10.9813H82.5727L89.3148 0H96.7638V0.00153177Z" fill="#1A1A1A"></path></g></svg></div>
             <nav aria-label="navigation principal">
                 <ul>
-                    <li> <a href="#introduction"> Introduction </a></li>
-                    <li> <a href="#HTMLCSS"> Pourquoi apprendre HTML/CSS</a></li>
-                    <li><a href="#balises"> Les balises de base</a></li>
+                    <li><a href="#introduction"> Introduction</a></li>
+                    <li><a href="#HTMLCSS"> Pourquoi&nbsp;apprendre&nbsp;HTML/CSS</a></li>
+                    <li><a href="#balises"> Les&nbsp;balises&nbsp;de&nbsp;base</a></li>
                     <li><a href="#tips"> Tips</a></li>
                     <li><a href="#contact"> Contact</a></li>
                 </ul>
@@ -31,16 +32,16 @@
 
     <main>
         <section id="introduction">
-                    <h1>Le guide HTML/CSS pour Débutants</h1>
-                <div class="card">
-                    <h2>Vous rêvez d'apprendre à créer des sites web ?</h2>
-                </div>
-                <div class="containerGrid">
-                <div class="card cardGrid">
+            <h1>Le guide HTML/CSS pour Débutants</h1>
+            <div class="card ">
+                <h2>Vous rêvez d'apprendre à créer des sites web ?</h2>
+            </div>
+            <div class="containerGrid">
+                <div class="card cardGrid cardIn">
                     <p> <strong>Apprenez HTML et CSS !</strong> Vous allez vous initier à la programmation avec des langages accessibles, faciles à apprendre, et incontournables du Web : HTML5 et CSS3. </br>
                     C’est très souvent par ces langages qu’on commence quand on apprend à programmer, car ils sont à la base de tous les sites que vous pouvez voir lorsque vous naviguez sur internet&nbsp;!</p>
                 </div>
-                <div class="card cardGrid">
+                <div class="card cardGrid cardIn">
                     <p> Si vous pensez ne pas avoir le niveau pour suivre ce cours, ne vous inquiétez pas : HTML et CSS sont des langages très abordables. Nous allons les découvrir pas à pas : de toute façon, on vous explique tout et vous serez très vite capable d'ajouter du texte à votre site, de construire un menu de navigation, d'insérer des images... <em>et bien plus encore ! </em></p>
                 </div>
             </div>
@@ -174,7 +175,7 @@
                 <div class="card">
                     <form action="#" method="post">
                         <fieldset>
-                            <legend><h4>Vous avez une question ?</h4></legend>
+                            <legend>Vous avez une question ?</legend>
                             <ul>
                                 <li><label for="prenom"> Prénom: </label></li>
                                 <li><input id="prenom" name="prenom" placeholder="Ex:Jacques" type="text" maxlength="20" minlength="2"/></li>
@@ -188,8 +189,8 @@
                                 <li><input id="newsletter" name="newsletter" type="checkbox"/>
                                     <label for="newsletter">Inscription Newsletter</label></li>
 
-                                <li><button type="submit" value="form"> Envoyer </button>
-                                    <button type="submit" value="form"> Effacer </button></li>
+                                <li><button type="submit" value="form" class="float"> Envoyer </button>
+                                    <button type="submit" value="form" class="float"> Effacer </button></li>
                             </ul>
                         </fieldset>
                     </form>
@@ -221,7 +222,7 @@
                 </nav>
             </div>
         </div>
-        
+
         <div class="containerFlex containerCenter mentionL">
             <div class="card">
                 <nav aria-label="mention legal">
