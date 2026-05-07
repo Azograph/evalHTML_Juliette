@@ -3,44 +3,41 @@ body {
     margin: auto;
 }
 
-main {
-    max-width: 800px;
-    margin: auto;
+:root {
+    --color-clair: #e0e0e0;     /* var(--color-clair);  */
+    --color-fonce: #333333;     /* var(--color-fonce);  */
+    --color-accent: #facc15;    /* var(--color-accent); */
+    --color-hover: #3b82f6;     /* var(--color-hover);  */
 }
 
 header {
-    text-align: center;
+    background-color: var(--color-clair);
+    margin: auto;
+    nav {
+        ul {
+            list-style: none;
+            padding-left: 2vh;
+                li {
+                    display: inline;
+                    margin-right: 0.5vh;
+                    margin-left: 0.5vh;
+            }
+        }   
+    }
 }
 
-p, ul, ol, label, textarea {
-    color:  #333333;
-    font-family: "Open Sans", sans-serif;
-}
-
-a:hover {
-    color:#3b82f6
-}
-
-button, input, textarea {
-    background-color: #e0e0e0;
-}
-
-button:hover {
-    background-color:#3b82f6
-}
-
-button {
-    padding: 10px;
-    border: none;
-    border-radius: 10px;
+main {
+    max-width: 88vh;
+    margin: auto;
 }
 
 h1 {
     font-family: "Montserrat", sans-serif;
+    text-align: center;
 }
 
 h2 {
-    border-bottom:1px solid #333333;
+    border-bottom:1px solid var(--color-fonce);
 }
 
 h2, h3, h4 {
@@ -48,57 +45,108 @@ h2, h3, h4 {
     margin: 0px;
 }
 
+p, ul, ol, label, textarea, a {
+    color: var(--color-fonce);
+    font-family: "Open Sans", sans-serif;
+}
+
+a:hover {
+    color:var(--color-hover);
+}
+
+a:visited {
+    color:  var(--color-fonce);
+}
+
+button, input, textarea {
+    background-color:var(--color-clair);
+}
+
+button:hover {
+    background-color:var(--color-hover);
+}
+
+button {
+    padding: 1vh;
+    border: none;
+    border-radius: 1vh;
+}
+
 input, textarea {
     border: none;
-    border-radius: 5px;
-    padding: 5px;
+    border-radius: 0.5vh;
+    padding: 0.5vh;
 }
+
+
 
 form {
     ul {
         list-style: none;
-        padding-left: 20px;
+        padding-left: 2vh;
     }
     li {
-        margin-bottom: 5px;
+        margin-bottom: 0.5vh;
     }
     input, textarea {
-        margin-bottom: 10px;
-        margin-right: 20px;
+        margin-bottom: 1vh;
+        margin-right: 2vh;
     }
     fieldset {
-        border-radius: 10px;
+        border-radius: 1vh;
     }
     button {
-        background-color: #facc15;
+        background-color: var(--color-accent);
     }
+}
+
+code {
+    color:var(--color-clair);
+    white-space: normal;
 }
 
 footer {
-    padding: 20px;
-    background-color: #e0e0e0;
+    background-color:var(--color-clair);
 }
 
+.mentionL {
+    background-color:var(--color-fonce);
+    a {
+        font-size: 0.8em;
+        color:var(--color-accent);
+        text-decoration: none;
+    }
+    .card  {
+        margin: 0;
+    }
+}
 
 /* CARD */
 .card {
-    padding: 10px;
-    margin: 10px;
+    padding: 1vh;
+    margin: 1vh;
 }
 
 .cardIn {
-    margin-top: 0px;
-    padding-top: 0px;
+    margin-top: 0;
+    padding-top: 0;
 }
 
 .cardCode {
-    background-color: #333333;
-    border-radius: 10px;
-    padding: 10px;
-    p {color: #e0e0e0;
+    background-color:var(--color-fonce);
+    border-radius: 1vh;
+    padding: 1vh;
+    p {color:var(--color-clair);
     margin: 0;
     }
 }
+
+.cardExemple {
+    background-color:var(--color-clair);
+    border-radius: 1vh;
+    padding: 1.5vh;
+}
+
 
 /* CONTAINER FLEX */
 .containerFlex {
@@ -110,10 +158,11 @@ footer {
     flex-direction: column;
 }
 
-.cardExemple {
-    background-color: #e0e0e0;
-    border-radius: 10px;
-    padding: 15px;
+.containerNav {
+    justify-content: space-between;
+    align-items: center;
+    padding: 2vh;
+    max-width: 88vh;
 }
 
 .containerCenter {
@@ -121,12 +170,33 @@ footer {
 }
 
 .containerFooter {
-    max-width: 800px;
+    max-width: 88vh;
     margin: auto;
 }
 
 /* CONTAINER GRID */
 .containerGrid {
     display: grid;
+    grid-template-columns: repeat(2, 1fr);
 }
 
+/* RESPONSIVE */
+
+
+        @media (max-width: 768px) {
+
+        }
+
+        @media (max-width: 576px) {
+            
+        }
+
+        @media (max-width: 480px) {
+            .containerNav {
+                flex-direction: column;
+            }
+            .containerGrid {
+                grid-template-columns: repeat(1, 1fr);
+                
+            }
+        }
